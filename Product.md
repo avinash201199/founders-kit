@@ -175,5 +175,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Freemium</td>
 	<td><a href="https://stagepeek.live">stagepeek.live</a></td>
 </tr>
+<tr>
+	<td>LogBrew</td>
+	<td>SaaS / Developer Tools</td>
+	<td>Error tracking with logs, traces, and crash reports in one place, plus an MCP server so any AI agent can help fix production bugs.</td>
+	<td>Developers and small software teams</td>
+	<td>Freemium</td>
+	<td><a href="https://logbrew.co">logbrew.co</a></td>
+</tr>
 </tbody>
 </table>
