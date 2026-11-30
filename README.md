@@ -26,6 +26,16 @@ This repository is a curated directory of essential resources for every stage of
 
 🌐 [List Your Startup](https://startupsmap.co.in/)
 
+## Featured Tools
+
+**[Toskie](https://toskie.com/)** - A verified work-life platform. Use TeamUp to find collaborators and co-founders nearby, with verified businesses, jobs and upskilling on the way. Available on web, iOS and Android.
+
+🌐 [Try Toskie](https://toskie.com/)
+
+**[Helvetly](https://www.helvetly.com/)** - A Swiss-built online back office for freelancers and small businesses. Manage clients, invoices with Swiss QR bills, expenses, e-signatures, VAT returns and payroll in one place. Free plan available.
+
+🌐 [Try Helvetly](https://www.helvetly.com/)
+
 ##  Who Is This For?
 
 - **Founders & Co-founders** - Building your startup from scratch
