@@ -234,6 +234,7 @@ This collection includes:
 - [Squadhelp](https://www.squadhelp.com/)
 
 ### Co-founders
+- [Toskie](https://toskie.com/) - Verified work-life platform to find collaborators nearby with TeamUp, plus verified businesses, jobs and upskilling.
 - [Founders and Co-founders by Startups.com](https://www.startups.com/)
 
 ### Growth Resources
@@ -498,6 +499,7 @@ This collection includes:
 
 ## Payments
 
+- [Helvetly](https://www.helvetly.com/) - Swiss-built online back office for freelancers and small businesses: invoices with Swiss QR bills, expenses, contracts, VAT returns and payroll.
 - [Dodo payments](https://app.dodopayments.com/partners/sYbKltTo3h/signup)
 - [AgentaOS](https://agentaos.ai/)
 - [Stripe](https://stripe.com/)
