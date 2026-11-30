@@ -183,5 +183,21 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Paid (14-day free trial)</td>
 	<td><a href="https://www.genaya.com">genaya.com</a></td>
 </tr>
+<tr>
+	<td>Toskie</td>
+	<td>Community / Careers</td>
+	<td>Verified work-life platform to start a business, find collaborators nearby (TeamUp), apply for verified jobs and learn new skills. Available on web, iOS and Android.</td>
+	<td>Founders, job seekers, freelancers and learners</td>
+	<td>Free</td>
+	<td><a href="https://toskie.com/">toskie.com</a></td>
+</tr>
+<tr>
+	<td>Helvetly</td>
+	<td>SaaS / Finance &amp; Back Office</td>
+	<td>Swiss-built back office to manage clients, invoices with Swiss QR bills, expenses, e-signatures, VAT returns, books and employees in one place.</td>
+	<td>Freelancers, startups and small businesses (Switzerland first)</td>
+	<td>Freemium (14-day Pro trial)</td>
+	<td><a href="https://www.helvetly.com/">helvetly.com</a></td>
+</tr>
 </tbody>
 </table>
