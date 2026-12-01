@@ -199,5 +199,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Freemium (14-day Pro trial)</td>
 	<td><a href="https://www.helvetly.com/">helvetly.com</a></td>
 </tr>
+<tr>
+		<td>PdfWord</td>
+	<td>PDF &amp; Document Tools</td>
+		<td>61 free PDF tools that run 100% in your browser.</td>
+	<td>Founders, students and professionals working with PDF files</td>	
+		<td>Free</td>
+		<td><a href="https://pdfwordtools.pages.dev">pdfwordtools.pages.dev</a></td>
+</tr>
 </tbody>
 </table>
