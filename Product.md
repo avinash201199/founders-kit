@@ -199,5 +199,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Freemium (14-day Pro trial)</td>
 	<td><a href="https://www.helvetly.com/">helvetly.com</a></td>
 </tr>
+<tr>
+	<td>form6765-rd-credit-174a-cli</td>
+	<td>Finance / Tax / Developer Tools</td>
+	<td>Zero-dependency offline Node.js CLI for 2026 IRS Form 6765 R&amp;D Tax Credits (ASC vs. Regular), Form 8974 $500K QSB payroll tax offsets, and P.L. 119-21 IRC Section 174A domestic expensing.</td>
+	<td>Startup founders, fractional CFOs, controllers, and CPA tax teams</td>
+	<td>Free</td>
+	<td><a href="https://github.com/hanzili/form6765-rd-credit-174a-cli">github.com/hanzili/form6765-rd-credit-174a-cli</a></td>
+</tr>
 </tbody>
 </table>
