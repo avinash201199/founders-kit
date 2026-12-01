@@ -234,6 +234,7 @@ This collection includes:
 - [Squadhelp](https://www.squadhelp.com/)
 
 ### Co-founders
+- [Toskie](https://toskie.com/) - Verified work-life platform to find collaborators nearby with TeamUp, plus verified businesses, jobs and upskilling.
 - [Founders and Co-founders by Startups.com](https://www.startups.com/)
 
 ### Growth Resources
@@ -386,6 +387,7 @@ This collection includes:
 - [Snappa](https://snappa.com/)
 - [RemoveBg](https://remove.bg/)
 - [EzGIF](https://ezgif.com/)
+- [Tinymast](https://tinymast.com/)
 - [BannerSnack](https://www.bannersnack.com/)
 - [Screely](https://screely.com/)
 - [BudgetPixel Design Templates](https://budgetpixel.com/design/templates)
@@ -497,6 +499,7 @@ This collection includes:
 
 ## Payments
 
+- [Helvetly](https://www.helvetly.com/) - Swiss-built online back office for freelancers and small businesses: invoices with Swiss QR bills, expenses, contracts, VAT returns and payroll.
 - [Dodo payments](https://app.dodopayments.com/partners/sYbKltTo3h/signup)
 - [AgentaOS](https://agentaos.ai/)
 - [Stripe](https://stripe.com/)
@@ -920,13 +923,9 @@ This collection includes:
 - [F6S](https://www.f6s.com/)
 - [KillerStartups](http://www.killerstartups.com/)
 - [Startup Buffer](https://startupbuffer.com/)
-- [AllStartups.info](http://www.allstartups.info/)
-- [BetaPage](https://betapage.co/)
-- [Index.co](https://index.co/)
 - [Gust](https://gust.com/)
 - [Startup Project](http://www.startupproject.org/)
 - [Springwise](https://www.springwise.com/)
-- [Launch Lister](https://launchlister.com/)
 - [Vator.tv](http://vator.tv/)
 - [NextBigWhat](https://www.nextbigwhat.com/)
 - [SnapMunk](https://www.snapmunk.com/submit-your-startup)
@@ -942,6 +941,7 @@ This collection includes:
 - [Startup Ranking](https://www.startupranking.com/)
 - [AwesomeIndie](https://awesomeindie.com/)
 - [StarTap](https://startap.cc/) — Free directory where makers list websites and visitors support projects through a star-clicking game.
+- [SaaSCity](https://saascity.io/) — Interactive 3D SaaS and startup launch directory with a curated [free dofollow directories list](https://saascity.io/free-dofollow-directories).
 
 ### Relevant Subreddits
 - [r/coding](https://www.reddit.com/r/coding/)
