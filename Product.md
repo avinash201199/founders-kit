@@ -199,5 +199,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Freemium (14-day Pro trial)</td>
 	<td><a href="https://www.helvetly.com/">helvetly.com</a></td>
 </tr>
+<tr>
+	<td>CVfy</td>
+	<td>SaaS / Career</td>
+	<td>Turns a PDF or DOCX resume into a hosted portfolio website.</td>
+	<td>Students, job seekers and founders who need a personal site</td>
+	<td>Free</td>
+	<td><a href="https://cvfy.dev">cvfy.dev</a></td>
+</tr>
 </tbody>
 </table>
