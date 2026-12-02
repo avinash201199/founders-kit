@@ -802,6 +802,7 @@ This collection includes:
 ### Video
 - [Gumlet](https://www.gumlet.com/startups/)
 - [Shotstack Startup Program](https://shotstack.io/solutions/startups/)
+- [Meetful Startup Perks](https://meetful.com/perks)
 
 ### Hardware
 - [SOLIDWORKS for Startups](https://www.solidworks.com/solution/organization-type/entrepreneurs-startups)
