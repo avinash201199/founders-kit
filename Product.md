@@ -199,5 +199,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Freemium (14-day Pro trial)</td>
 	<td><a href="https://www.helvetly.com/">helvetly.com</a></td>
 </tr>
+<tr>
+	<td>remove.ac</td>
+	<td>AI / Developer Tools / Image Editing</td>
+	<td>Free browser-local single and 50-image batch background remover plus a drop-in /v1.0/removebg Cloud GPU API with Node, Python, n8n, and MCP support.</td>
+	<td>Developers migrating off remove.bg APIs, e-commerce sellers, and indie makers</td>
+	<td>Freemium</td>
+	<td><a href="https://remove.ac">remove.ac</a></td>
+</tr>
 </tbody>
 </table>
