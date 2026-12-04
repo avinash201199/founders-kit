@@ -215,5 +215,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Freemium</td>
 	<td><a href="https://logbrew.co">logbrew.co</a></td>
 </tr>
+<tr>
+	<td>Kliv</td>
+	<td>SaaS / AI / No-Code</td>
+	<td>AI app builder: describe a web app in plain language and get a working app with a database, sign-in, payments through your own Stripe account, email and hosting.</td>
+	<td>Founders and small businesses who want a working web app without writing code</td>
+	<td>Freemium</td>
+	<td><a href="https://kliv.dev/">kliv.dev</a></td>
+</tr>
 </tbody>
 </table>
