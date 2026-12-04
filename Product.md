@@ -176,6 +176,14 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td><a href="https://stagepeek.live">stagepeek.live</a></td>
 </tr>
 <tr>
+	<td>Transformer.gg</td>
+	<td>Marketing</td>
+	<td>Marketplace where a brand pastes its website, gets X creators who fit, and books a sponsored post from the dashboard or through an MCP server, CLI or REST API.</td>
+	<td>Brands buying sponsored posts on X, and the creators who publish them.</td>
+	<td>Freemium</td>
+	<td><a href="https://transformer.gg/">transformer.gg</a></td>
+</tr>
+<tr>
 	<td>Genaya</td>
 	<td>SaaS / CRM / Field Service</td>
 	<td>One app and one AI that run a service business: an AI receptionist for calls, texts and chats, scheduling, CRM, estimates and invoices, and payments.</td>
