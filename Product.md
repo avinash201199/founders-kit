@@ -215,5 +215,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Freemium</td>
 	<td><a href="https://logbrew.co">logbrew.co</a></td>
 </tr>
+<tr>
+	<td>MimikFlow</td>
+	<td>SaaS / AI / Sales</td>
+	<td>AI SDR that finds hot leads (buying signals, post engagers, profile visitors), works them across LinkedIn, email and WhatsApp, finds their phone numbers for a call list, and books the meetings.</td>
+	<td>Founders, B2B sales teams and agencies doing outbound</td>
+	<td>Paid (14-day free trial)</td>
+	<td><a href="https://mimikflow.com">mimikflow.com</a></td>
+</tr>
 </tbody>
 </table>
