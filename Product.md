@@ -215,5 +215,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Freemium</td>
 	<td><a href="https://logbrew.co">logbrew.co</a></td>
 </tr>
+<tr>
+	<td>Free LLM API Hub</td>
+	<td>AI / Developer Tools</td>
+	<td>Open dataset (MIT) of free tiers and trial credits for LLM APIs, each entry dated and sourced, with a no-auth JSON API and CSV.</td>
+	<td>Developers and founders prototyping on LLM APIs</td>
+	<td>Free</td>
+	<td><a href="https://freellmapihub.com/">freellmapihub.com</a></td>
+</tr>
 </tbody>
 </table>
