@@ -215,5 +215,37 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Freemium</td>
 	<td><a href="https://logbrew.co">logbrew.co</a></td>
 </tr>
+<tr>
+	<td>TrustCaptcha</td>
+	<td>Security / Bot Protection</td>
+	<td>Protects website forms against automated submissions with a background CAPTCHA and server-side token verification.</td>
+	<td>Web developers and digital agencies</td>
+	<td>Free for non-commercial use / Paid</td>
+	<td><a href="https://www.trustcomponent.com/en/products/captcha">trustcomponent.com/en/products/captcha</a></td>
+</tr>
+<tr>
+	<td>TrustComponent Monitoring</td>
+	<td>Developer Tools / Uptime Monitoring</td>
+	<td>Checks websites and APIs for downtime and publishes availability on hosted status pages.</td>
+	<td>Website operators, engineering teams and digital agencies</td>
+	<td>Freemium</td>
+	<td><a href="https://www.trustcomponent.com/en/products/monitoring">trustcomponent.com/en/products/monitoring</a></td>
+</tr>
+<tr>
+	<td>TrustAnalytics</td>
+	<td>Web Analytics</td>
+	<td>Measures website traffic, custom events and conversions with cookieless tracking by default.</td>
+	<td>Website owners, marketers and digital agencies</td>
+	<td>Freemium</td>
+	<td><a href="https://www.trustcomponent.com/en/products/analytics">trustcomponent.com/en/products/analytics</a></td>
+</tr>
+<tr>
+	<td>TrustComponent VAT Checker</td>
+	<td>Finance / VAT ID Validation</td>
+	<td>Checks VAT identification numbers against EU VIES individually or in batches through a dashboard or API.</td>
+	<td>Finance teams and developers supporting B2B sales</td>
+	<td>Freemium</td>
+	<td><a href="https://www.trustcomponent.com/en/products/vat-checker">trustcomponent.com/en/products/vat-checker</a></td>
+</tr>
 </tbody>
 </table>
