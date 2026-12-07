@@ -215,5 +215,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Freemium</td>
 	<td><a href="https://logbrew.co">logbrew.co</a></td>
 </tr>
+<tr>
+	<td>CompressGIF</td>
+	<td>Design &amp; Media Tools</td>
+	<td>Free browser-based GIF compressor and editor (target file size in KB/MB, resize, crop, reverse, speed, FPS, GIF to PNG, video to GIF) powered by Gifsicle WebAssembly with local on-device processing and no upload or watermark.</td>
+	<td>Developers, designers, community managers, and content creators</td>
+	<td>Free</td>
+	<td><a href="https://compressgifonline.com/">compressgifonline.com</a></td>
+</tr>
 </tbody>
 </table>
