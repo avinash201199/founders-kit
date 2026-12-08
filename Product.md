@@ -215,5 +215,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Freemium</td>
 	<td><a href="https://logbrew.co">logbrew.co</a></td>
 </tr>
+<tr>
+	<td>Kleo AI</td>
+	<td>AI / Video</td>
+	<td>Chat-based AI studio that makes videos (Seedance 2.5, Kling 4.0, Wan 3.0), pictures, voiceovers and music, with the credit price shown before each generation.</td>
+	<td>Founders, marketers and creators who need ads, Reels and product videos</td>
+	<td>Freemium</td>
+	<td><a href="https://kleooai.com/">kleooai.com</a></td>
+</tr>
 </tbody>
 </table>
