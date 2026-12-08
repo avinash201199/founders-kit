@@ -507,6 +507,7 @@ This collection includes:
 - [Adyen](https://www.adyen.com/)
 - [PagarMe](https://pagar.me/)
 - [Square](https://squareup.com/)
+- [IMBA Wallet](https://imbawallet.com/) - Multi-chain crypto wallet & Ed25519 Agent API/MCP for USDT-funded virtual Visa/Mastercard cards (Apple/Google Pay), 150+ country travel eSIMs, and ~20,000 digital gift cards.
 - [Bolt](https://www.bolt.com/)
 - [Paymob](https://www.paymob.com/)
 - [Paytabs](https://www.paytabs.com/)
