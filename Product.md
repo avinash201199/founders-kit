@@ -215,5 +215,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Freemium</td>
 	<td><a href="https://logbrew.co">logbrew.co</a></td>
 </tr>
+<tr>
+	<td>Tivrin</td>
+	<td>SaaS / AI / Recruiting &amp; Careers</td>
+	<td>Zero-auth Streamable HTTP MCP server (9 tools) across 500,000+ direct-employer roles, stated-pay salary benchmarks, AI first-round screening, and ATS career calculators.</td>
+	<td>Founders, hiring teams, recruiters, and job seekers</td>
+	<td>Freemium</td>
+	<td><a href="https://tivrin.com">tivrin.com</a></td>
+</tr>
 </tbody>
 </table>
