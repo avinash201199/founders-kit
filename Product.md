@@ -247,5 +247,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Freemium</td>
 	<td><a href="https://www.trustcomponent.com/en/products/vat-checker">trustcomponent.com/en/products/vat-checker</a></td>
 </tr>
+<tr>
+	<td>TrustConsent</td>
+	<td>Privacy / Cookie Consent</td>
+	<td>Publishes cookie banners, controls third-party scripts and records visitor choices.</td>
+	<td>Website teams, developers and digital agencies</td>
+	<td>Freemium</td>
+	<td><a href="https://www.trustcomponent.com/en/products/consent">trustcomponent.com/en/products/consent</a></td>
+</tr>
 </tbody>
 </table>
