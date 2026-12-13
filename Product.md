@@ -215,5 +215,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Freemium</td>
 	<td><a href="https://logbrew.co">logbrew.co</a></td>
 </tr>
+<tr>
+	<td>Lead Scorer</td>
+	<td>AI / Marketing / CRM</td>
+	<td>Connects AI agents to a shared workspace for market monitoring, approved LinkedIn scheduling, prospect qualification, and sales opportunity tracking via MCP.</td>
+	<td>B2B founders, marketing teams, and sales teams</td>
+	<td>Freemium</td>
+	<td><a href="https://lead-scorer.com/mcp-server">lead-scorer.com</a></td>
+</tr>
 </tbody>
 </table>
