@@ -617,6 +617,9 @@ This collection includes:
 
 ---
 
+### SEO Tools
+- [SEOService.pk](https://www.seoservice.pk/seo-tools.html) - 12 free SEO tools online — SEO audit, keyword density, word counter, meta tags and sitemap. Free, no sign-up.
+
 ## User Feedback
 
 - [Upvoty](https://upvoty.com/)
