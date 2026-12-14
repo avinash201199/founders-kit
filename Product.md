@@ -215,5 +215,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Freemium</td>
 	<td><a href="https://logbrew.co">logbrew.co</a></td>
 </tr>
+<tr>
+	<td>Roadmarq</td>
+	<td>SaaS / Product</td>
+	<td>Feature request and bug report board with voting without an account, a public roadmap and a changelog, embeddable in your site.</td>
+	<td>Startups and product teams collecting customer feedback</td>
+	<td>Freemium</td>
+	<td><a href="https://roadmarq.ai/">roadmarq.ai</a></td>
+</tr>
 </tbody>
 </table>
