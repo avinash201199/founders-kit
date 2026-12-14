@@ -215,5 +215,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Freemium</td>
 	<td><a href="https://logbrew.co">logbrew.co</a></td>
 </tr>
+<tr>
+	<td>FirstSale.ai</td>
+	<td>AI / Creator Tools</td>
+	<td>Guided launch checklist with reusable AI prompts for picking a niche and planning a first $29 digital product, from research to sales page and launch emails.</td>
+	<td>Creators and experts launching their first digital product</td>
+	<td>Freemium</td>
+	<td><a href="https://firstsale.ai">firstsale.ai</a></td>
+</tr>
 </tbody>
 </table>
