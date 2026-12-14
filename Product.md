@@ -215,5 +215,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Freemium</td>
 	<td><a href="https://logbrew.co">logbrew.co</a></td>
 </tr>
+<tr>
+<td>12 Free SEO Tools by SEOService.pk</td>
+<td>SEO Tools / Marketing</td>
+<td>12 free SEO tools from SEOService.pk — SEO audit checker, keyword density checker, word counter, meta tag generator, sitemap generator and more. Free, no sign-up, no payment.</td>
+<td>Founders, marketers, and website owners</td>
+<td>Free</td>
+<td><a href="https://www.seoservice.pk/seo-tools.html">SEOService.pk</a></td>
+</tr>
 </tbody>
 </table>
