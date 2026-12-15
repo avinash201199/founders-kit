@@ -215,5 +215,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Freemium</td>
 	<td><a href="https://logbrew.co">logbrew.co</a></td>
 </tr>
+<tr>
+	<td>SeedTopic</td>
+	<td>Marketing</td>
+	<td>Self-serve Reddit marketing platform and OpenAPI 3.1 REST API with free real-time brand Reddit diagnostics, subreddit rule pre-checks, immediate or scheduled posting, logged-out visibility verification, daily post impression screenshots, and 48h/7d/14d/30d retention warranties with automatic credit refunds.</td>
+	<td>Founders, indie makers, SaaS teams, and growth marketers</td>
+	<td>Freemium</td>
+	<td><a href="https://seedtopic.com/en/home">seedtopic.com</a></td>
+</tr>
 </tbody>
 </table>
