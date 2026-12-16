@@ -264,5 +264,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://freellmapihub.com/">freellmapihub.com</a></td>
 </tr>
+<tr>
+	<td>Seller Tool Shed</td>
+	<td>E-commerce tools</td>
+	<td>Calculates marketplace fees, selling prices and margins and provides barcode labels and inventory worksheets.</td>
+	<td>Independent online shops and marketplace sellers</td>
+	<td>Free</td>
+	<td><a href="https://sellertoolshed.com/">sellertoolshed.com</a></td>
+</tr>
 </tbody>
 </table>
