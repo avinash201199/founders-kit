@@ -263,6 +263,7 @@ This collection includes:
 - [500 Startups](https://500.co/)
 - [Plug and Play](https://www.plugandplaytechcenter.com/)
 - [accelerator.directory](https://accelerator.directory/)
+- [Creditable Builder Program](https://creditable.vc/apply) - Funded AI tools and a private cohort for selected builders under a proposed 7% equity agreement.
 
 ---
 
