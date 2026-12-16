@@ -320,5 +320,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>B2B founders, marketing teams, and sales teams</td>
 	<td>Freemium</td>
 	<td><a href="https://lead-scorer.com/mcp-server">lead-scorer.com</a></td>
+</tr>
+<tr>
+	<td>XFeedAPI</td>
+	<td>Developer Tools / Data API</td>
+	<td>Search public X posts and read profiles and timelines through a REST API or hosted MCP server.</td>
+	<td>Developers building brand monitoring and social research tools</td>
+	<td>Pay as you go (14-day free trial)</td>
+	<td><a href="https://xfeedapi.com/">xfeedapi.com</a></td>
 </tbody>
 </table>
