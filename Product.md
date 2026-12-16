@@ -104,6 +104,7 @@ Add new products as a new table row at the end of the tbody section, below the p
 <td>Freemium</td>
 <td><a href="https://crmlead.io">crmlead.io</a></td>
 </tr>
+<tr>
 <td>Agent QA</td>
 <td>Developer Tools / Testing</td>
 <td>Runs YAML-defined tests for AI agents across models, browsers, and devices.</td>
@@ -215,13 +216,69 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Freemium</td>
 	<td><a href="https://logbrew.co">logbrew.co</a></td>
 </tr>
-		<tr>
-			<td>Photo Tool Shed</td>
-			<td>Design Tools</td>
-			<td>Resizes and compresses image batches, converts HEIC or WebP and makes image palettes in the browser.</td>
-			<td>Designers, photographers and independent shops</td>
-			<td>Free</td>
-			<td><a href="https://phototoolshed.com/">phototoolshed.com</a></td>
-		</tr>
+<tr>
+	<td>PdfWord</td>
+	<td>PDF &amp; Document Tools</td>
+	<td>61 free PDF tools that run 100% in your browser.</td>
+	<td>Founders, students and professionals working with PDF files</td>
+	<td>Free</td>
+	<td><a href="https://pdfwordtools.pages.dev">pdfwordtools.pages.dev</a></td>
+</tr>
+<tr>
+	<td>CVfy</td>
+	<td>SaaS / Career</td>
+	<td>Turns a PDF or DOCX resume into a hosted portfolio website.</td>
+	<td>Students, job seekers and founders who need a personal site</td>
+	<td>Free</td>
+	<td><a href="https://cvfy.dev">cvfy.dev</a></td>
+</tr>
+<tr>
+	<td>remove.ac</td>
+	<td>AI / Developer Tools / Image Editing</td>
+	<td>Free browser-local single and 50-image batch background remover plus a drop-in /v1.0/removebg Cloud GPU API with Node, Python, n8n, and MCP support.</td>
+	<td>Developers migrating off remove.bg APIs, e-commerce sellers, and indie makers</td>
+	<td>Freemium</td>
+	<td><a href="https://remove.ac">remove.ac</a></td>
+</tr>
+<tr>
+	<td>MimikFlow</td>
+	<td>SaaS / AI / Sales</td>
+	<td>AI SDR that finds hot leads (buying signals, post engagers, profile visitors), works them across LinkedIn, email and WhatsApp, finds their phone numbers for a call list, and books the meetings.</td>
+	<td>Founders, B2B sales teams and agencies doing outbound</td>
+	<td>Paid (14-day free trial)</td>
+	<td><a href="https://mimikflow.com">mimikflow.com</a></td>
+</tr>
+<tr>
+	<td>Kliv</td>
+	<td>SaaS / AI / No-Code</td>
+	<td>AI app builder: describe a web app in plain language and get a working app with a database, sign-in, payments through your own Stripe account, email and hosting.</td>
+	<td>Founders and small businesses who want a working web app without writing code</td>
+	<td>Freemium</td>
+	<td><a href="https://kliv.dev/">kliv.dev</a></td>
+</tr>
+<tr>
+	<td>Free LLM API Hub</td>
+	<td>AI / Developer Tools</td>
+	<td>Open dataset (MIT) of free tiers and trial credits for LLM APIs, each entry dated and sourced, with a no-auth JSON API and CSV.</td>
+	<td>Developers and founders prototyping on LLM APIs</td>
+	<td>Free</td>
+	<td><a href="https://freellmapihub.com/">freellmapihub.com</a></td>
+</tr>
+<tr>
+	<td>Seller Tool Shed</td>
+	<td>E-commerce tools</td>
+	<td>Calculates marketplace fees, selling prices and margins and provides barcode labels and inventory worksheets.</td>
+	<td>Independent online shops and marketplace sellers</td>
+	<td>Free</td>
+	<td><a href="https://sellertoolshed.com/">sellertoolshed.com</a></td>
+</tr>
+</tr>
+<tr>
+	<td>Photo Tool Shed</td>
+	<td>Design Tools</td>
+	<td>Resizes and compresses image batches, converts HEIC or WebP and makes image palettes in the browser.</td>
+	<td>Designers, photographers and independent shops</td>
+	<td>Free</td>
+	<td><a href="https://phototoolshed.com/">phototoolshed.com</a></td>
 </tbody>
 </table>
