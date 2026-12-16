@@ -328,5 +328,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Developers building brand monitoring and social research tools</td>
 	<td>Pay as you go (14-day free trial)</td>
 	<td><a href="https://xfeedapi.com/">xfeedapi.com</a></td>
+</tr>
+<tr>
+	<td>Roadmarq</td>
+	<td>SaaS / Product</td>
+	<td>Feature request and bug report board with voting without an account, a public roadmap and a changelog, embeddable in your site.</td>
+	<td>Startups and product teams collecting customer feedback</td>
+	<td>Freemium</td>
+	<td><a href="https://roadmarq.ai/">roadmarq.ai</a></td>
 </tbody>
 </table>
