@@ -344,5 +344,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Freemium</td>
 	<td><a href="https://firstsale.ai">firstsale.ai</a></td>
 </tr>
+<tr>
+	<td>Autotouch AI</td>
+	<td>SaaS / AI / Sales Engagement</td>
+	<td>AI-first B2B sales engagement platform with AI account research, verified work email and mobile enrichment, email and LinkedIn sequences, plus a REST API and remote MCP server.</td>
+	<td>B2B sales teams, founders, and revenue teams</td>
+	<td>Paid (Free trial)</td>
+	<td><a href="https://www.autotouch.ai">autotouch.ai</a></td>
+</tr>
 </tbody>
 </table>
