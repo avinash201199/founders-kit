@@ -263,6 +263,7 @@ This collection includes:
 - [500 Startups](https://500.co/)
 - [Plug and Play](https://www.plugandplaytechcenter.com/)
 - [accelerator.directory](https://accelerator.directory/)
+- [Creditable Builder Program](https://creditable.vc/apply) - Funded AI tools and a private cohort for selected builders under a proposed 7% equity agreement.
 
 ---
 
@@ -391,6 +392,7 @@ This collection includes:
 - [BannerSnack](https://www.bannersnack.com/)
 - [Screely](https://screely.com/)
 - [BudgetPixel Design Templates](https://budgetpixel.com/design/templates)
+- [QR Code Shed](https://qrcodeshed.com/bulk-qr-code-generator/)
 
 ### UI Libraries
 - [Ant.design](https://ant.design/)
@@ -460,6 +462,7 @@ This collection includes:
 - [Jasper](https://www.jasper.ai/)
 - [Lumen5](https://lumen5.com/)
 - [Captions](https://www.captions.ai/)
+- [Sprites](https://sprites.ai) - AI ads agent for marketers and founders
 
 ---
 
@@ -605,6 +608,7 @@ This collection includes:
 ### Social Media
 - [Buffer](https://buffer.com/)
 - [BuzzSumo](https://buzzsumo.com/)
+- [Nolyn influencer campaign report template](https://www.nolyn.ai/tools/influencer-campaign-report)
 - [SocialBlade](https://socialblade.com/)
 - [Tubebuddy](https://www.tubebuddy.com/)
 - [twtData](https://twtdata.com/)
@@ -728,6 +732,7 @@ This collection includes:
 - [Sellfy](https://sellfy.com/)
 - [Bitly](https://bitly.com/)
 - [Survey Monkey](https://www.surveymonkey.com/)
+- [Device Tool Shed Microphone Test](https://devicetoolshed.com/mic-test/) - See live microphone levels and play a short recording before a remote interview or product demo.
 
 ### Market Research
 - [GutCheck](https://www.gutcheck.com/)
@@ -802,6 +807,7 @@ This collection includes:
 ### Video
 - [Gumlet](https://www.gumlet.com/startups/)
 - [Shotstack Startup Program](https://shotstack.io/solutions/startups/)
+- [Meetful Startup Perks](https://meetful.com/perks)
 
 ### Hardware
 - [SOLIDWORKS for Startups](https://www.solidworks.com/solution/organization-type/entrepreneurs-startups)
