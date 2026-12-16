@@ -272,7 +272,6 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://sellertoolshed.com/">sellertoolshed.com</a></td>
 </tr>
-</tr>
 <tr>
 	<td>Photo Tool Shed</td>
 	<td>Design Tools</td>
@@ -336,5 +335,14 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Startups and product teams collecting customer feedback</td>
 	<td>Freemium</td>
 	<td><a href="https://roadmarq.ai/">roadmarq.ai</a></td>
+</tr>
+<tr>
+	<td>FirstSale.ai</td>
+	<td>AI / Creator Tools</td>
+	<td>Guided launch checklist with reusable AI prompts for picking a niche and planning a first $29 digital product, from research to sales page and launch emails.</td>
+	<td>Creators and experts launching their first digital product</td>
+	<td>Freemium</td>
+	<td><a href="https://firstsale.ai">firstsale.ai</a></td>
+</tr>
 </tbody>
 </table>
