@@ -920,6 +920,7 @@ This collection includes:
 - [Awesome Awesomeness](https://github.com/bayandin/awesome-awesomeness)
 - [Awesome CTO](https://github.com/kuchin/awesome-cto)
 - [Awesome TPM](https://github.com/kuchin/awesome-tpm)
+- [Free for Small Business](https://github.com/bitechnologylimited/free-for-small-business)
 
 ### Startup Directories
 - [BetaList](https://betalist.com/)
