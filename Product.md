@@ -280,5 +280,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Designers, photographers and independent shops</td>
 	<td>Free</td>
 	<td><a href="https://phototoolshed.com/">phototoolshed.com</a></td>
+</tr>
+<tr>
+	<td>Text Tool Shed</td>
+	<td>Writing and Productivity Tools</td>
+	<td>Count words, estimate reading time, compare text revisions and clean pasted paragraphs in the browser.</td>
+	<td>Founders and teams preparing web copy or launch materials</td>
+	<td>Free</td>
+	<td><a href="https://texttoolshed.com/">texttoolshed.com</a></td>
 </tbody>
 </table>
