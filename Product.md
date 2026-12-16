@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>StoreSash</td>
+	<td>Developer Tools / Design</td>
+	<td>Create App Store and Google Play screenshots. Pro reuses a saved layout across phone sizes and languages.</td>
+	<td>Indie developers and mobile app teams</td>
+	<td>Free editor / Pro $19 one-time</td>
+	<td><a href="https://storesash.talhalumida.chatgpt.site/">storesash.talhalumida.chatgpt.site</a></td>
+</tr>
 </tbody>
 </table>
