@@ -391,6 +391,7 @@ This collection includes:
 - [BannerSnack](https://www.bannersnack.com/)
 - [Screely](https://screely.com/)
 - [BudgetPixel Design Templates](https://budgetpixel.com/design/templates)
+- [QR Code Shed](https://qrcodeshed.com/bulk-qr-code-generator/)
 
 ### UI Libraries
 - [Ant.design](https://ant.design/)
