@@ -104,6 +104,7 @@ Add new products as a new table row at the end of the tbody section, below the p
 <td>Freemium</td>
 <td><a href="https://crmlead.io">crmlead.io</a></td>
 </tr>
+<tr>
 <td>Agent QA</td>
 <td>Developer Tools / Testing</td>
 <td>Runs YAML-defined tests for AI agents across models, browsers, and devices.</td>
@@ -214,6 +215,142 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Developers and small software teams</td>
 	<td>Freemium</td>
 	<td><a href="https://logbrew.co">logbrew.co</a></td>
+</tr>
+<tr>
+	<td>PdfWord</td>
+	<td>PDF &amp; Document Tools</td>
+	<td>61 free PDF tools that run 100% in your browser.</td>
+	<td>Founders, students and professionals working with PDF files</td>
+	<td>Free</td>
+	<td><a href="https://pdfwordtools.pages.dev">pdfwordtools.pages.dev</a></td>
+</tr>
+<tr>
+	<td>CVfy</td>
+	<td>SaaS / Career</td>
+	<td>Turns a PDF or DOCX resume into a hosted portfolio website.</td>
+	<td>Students, job seekers and founders who need a personal site</td>
+	<td>Free</td>
+	<td><a href="https://cvfy.dev">cvfy.dev</a></td>
+</tr>
+<tr>
+	<td>remove.ac</td>
+	<td>AI / Developer Tools / Image Editing</td>
+	<td>Free browser-local single and 50-image batch background remover plus a drop-in /v1.0/removebg Cloud GPU API with Node, Python, n8n, and MCP support.</td>
+	<td>Developers migrating off remove.bg APIs, e-commerce sellers, and indie makers</td>
+	<td>Freemium</td>
+	<td><a href="https://remove.ac">remove.ac</a></td>
+</tr>
+<tr>
+	<td>MimikFlow</td>
+	<td>SaaS / AI / Sales</td>
+	<td>AI SDR that finds hot leads (buying signals, post engagers, profile visitors), works them across LinkedIn, email and WhatsApp, finds their phone numbers for a call list, and books the meetings.</td>
+	<td>Founders, B2B sales teams and agencies doing outbound</td>
+	<td>Paid (14-day free trial)</td>
+	<td><a href="https://mimikflow.com">mimikflow.com</a></td>
+</tr>
+<tr>
+	<td>Kliv</td>
+	<td>SaaS / AI / No-Code</td>
+	<td>AI app builder: describe a web app in plain language and get a working app with a database, sign-in, payments through your own Stripe account, email and hosting.</td>
+	<td>Founders and small businesses who want a working web app without writing code</td>
+	<td>Freemium</td>
+	<td><a href="https://kliv.dev/">kliv.dev</a></td>
+</tr>
+<tr>
+	<td>Free LLM API Hub</td>
+	<td>AI / Developer Tools</td>
+	<td>Open dataset (MIT) of free tiers and trial credits for LLM APIs, each entry dated and sourced, with a no-auth JSON API and CSV.</td>
+	<td>Developers and founders prototyping on LLM APIs</td>
+	<td>Free</td>
+	<td><a href="https://freellmapihub.com/">freellmapihub.com</a></td>
+</tr>
+<tr>
+	<td>Seller Tool Shed</td>
+	<td>E-commerce tools</td>
+	<td>Calculates marketplace fees, selling prices and margins and provides barcode labels and inventory worksheets.</td>
+	<td>Independent online shops and marketplace sellers</td>
+	<td>Free</td>
+	<td><a href="https://sellertoolshed.com/">sellertoolshed.com</a></td>
+</tr>
+<tr>
+	<td>Photo Tool Shed</td>
+	<td>Design Tools</td>
+	<td>Resizes and compresses image batches, converts HEIC or WebP and makes image palettes in the browser.</td>
+	<td>Designers, photographers and independent shops</td>
+	<td>Free</td>
+	<td><a href="https://phototoolshed.com/">phototoolshed.com</a></td>
+</tr>
+<tr>
+	<td>Text Tool Shed</td>
+	<td>Writing and Productivity Tools</td>
+	<td>Count words, estimate reading time, compare text revisions and clean pasted paragraphs in the browser.</td>
+	<td>Founders and teams preparing web copy or launch materials</td>
+	<td>Free</td>
+	<td><a href="https://texttoolshed.com/">texttoolshed.com</a></td>
+</tr>
+<tr>
+	<td>CompressGIF</td>
+	<td>Design &amp; Media Tools</td>
+	<td>Free browser-based GIF compressor and editor (target file size in KB/MB, resize, crop, reverse, speed, FPS, GIF to PNG, video to GIF) powered by Gifsicle WebAssembly with local on-device processing and no upload or watermark.</td>
+	<td>Developers, designers, community managers, and content creators</td>
+	<td>Free</td>
+	<td><a href="https://compressgifonline.com/">compressgifonline.com</a></td>
+</tr>
+<tr>
+	<td>Kleo AI</td>
+	<td>AI / Video</td>
+	<td>Chat-based AI studio that makes videos (Seedance 2.5, Kling 4.0, Wan 3.0), pictures, voiceovers and music, with the credit price shown before each generation.</td>
+	<td>Founders, marketers and creators who need ads, Reels and product videos</td>
+	<td>Freemium</td>
+	<td><a href="https://kleooai.com/">kleooai.com</a></td>
+</tr>
+<tr>
+	<td>Tivrin</td>
+	<td>SaaS / AI / Recruiting &amp; Careers</td>
+	<td>Zero-auth Streamable HTTP MCP server (9 tools) across 500,000+ direct-employer roles, stated-pay salary benchmarks, AI first-round screening, and ATS career calculators.</td>
+	<td>Founders, hiring teams, recruiters, and job seekers</td>
+	<td>Freemium</td>
+	<td><a href="https://tivrin.com">tivrin.com</a></td>
+</tr>
+<tr>
+	<td>Lead Scorer</td>
+	<td>AI / Marketing / CRM</td>
+	<td>Connects AI agents to a shared workspace for market monitoring, approved LinkedIn scheduling, prospect qualification, and sales opportunity tracking via MCP.</td>
+	<td>B2B founders, marketing teams, and sales teams</td>
+	<td>Freemium</td>
+	<td><a href="https://lead-scorer.com/mcp-server">lead-scorer.com</a></td>
+</tr>
+<tr>
+	<td>XFeedAPI</td>
+	<td>Developer Tools / Data API</td>
+	<td>Search public X posts and read profiles and timelines through a REST API or hosted MCP server.</td>
+	<td>Developers building brand monitoring and social research tools</td>
+	<td>Pay as you go (14-day free trial)</td>
+	<td><a href="https://xfeedapi.com/">xfeedapi.com</a></td>
+</tr>
+<tr>
+	<td>Roadmarq</td>
+	<td>SaaS / Product</td>
+	<td>Feature request and bug report board with voting without an account, a public roadmap and a changelog, embeddable in your site.</td>
+	<td>Startups and product teams collecting customer feedback</td>
+	<td>Freemium</td>
+	<td><a href="https://roadmarq.ai/">roadmarq.ai</a></td>
+</tr>
+<tr>
+	<td>FirstSale.ai</td>
+	<td>AI / Creator Tools</td>
+	<td>Guided launch checklist with reusable AI prompts for picking a niche and planning a first $29 digital product, from research to sales page and launch emails.</td>
+	<td>Creators and experts launching their first digital product</td>
+	<td>Freemium</td>
+	<td><a href="https://firstsale.ai">firstsale.ai</a></td>
+</tr>
+<tr>
+	<td>Autotouch AI</td>
+	<td>SaaS / AI / Sales Engagement</td>
+	<td>AI-first B2B sales engagement platform with AI account research, verified work email and mobile enrichment, email and LinkedIn sequences, plus a REST API and remote MCP server.</td>
+	<td>B2B sales teams, founders, and revenue teams</td>
+	<td>Paid (Free trial)</td>
+	<td><a href="https://www.autotouch.ai">autotouch.ai</a></td>
 </tr>
 <tr>
 	<td>Health Vietnam</td>
