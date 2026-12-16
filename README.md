@@ -463,6 +463,7 @@ This collection includes:
 - [Lumen5](https://lumen5.com/)
 - [Captions](https://www.captions.ai/)
 - [Sprites](https://sprites.ai) - AI ads agent for marketers and founders
+- [Orkas](https://orkas.ai/?source=gh_founderskit) - Open-source desktop AI workspace for turning a founder’s project brief into reports, slides, and launch content.
 
 ---
 
