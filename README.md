@@ -461,6 +461,7 @@ This collection includes:
 - [Jasper](https://www.jasper.ai/)
 - [Lumen5](https://lumen5.com/)
 - [Captions](https://www.captions.ai/)
+- [Sprites](https://sprites.ai) - AI ads agent for marketers and founders
 
 ---
 
