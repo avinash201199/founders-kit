@@ -272,5 +272,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://sellertoolshed.com/">sellertoolshed.com</a></td>
 </tr>
+</tr>
+<tr>
+	<td>Photo Tool Shed</td>
+	<td>Design Tools</td>
+	<td>Resizes and compresses image batches, converts HEIC or WebP and makes image palettes in the browser.</td>
+	<td>Designers, photographers and independent shops</td>
+	<td>Free</td>
+	<td><a href="https://phototoolshed.com/">phototoolshed.com</a></td>
 </tbody>
 </table>
