@@ -104,6 +104,7 @@ Add new products as a new table row at the end of the tbody section, below the p
 <td>Freemium</td>
 <td><a href="https://crmlead.io">crmlead.io</a></td>
 </tr>
+<tr>
 <td>Agent QA</td>
 <td>Developer Tools / Testing</td>
 <td>Runs YAML-defined tests for AI agents across models, browsers, and devices.</td>
@@ -214,6 +215,38 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Developers and small software teams</td>
 	<td>Freemium</td>
 	<td><a href="https://logbrew.co">logbrew.co</a></td>
+</tr>
+<tr>
+	<td>PdfWord</td>
+	<td>PDF &amp; Document Tools</td>
+	<td>61 free PDF tools that run 100% in your browser.</td>
+	<td>Founders, students and professionals working with PDF files</td>
+	<td>Free</td>
+	<td><a href="https://pdfwordtools.pages.dev">pdfwordtools.pages.dev</a></td>
+</tr>
+<tr>
+	<td>CVfy</td>
+	<td>SaaS / Career</td>
+	<td>Turns a PDF or DOCX resume into a hosted portfolio website.</td>
+	<td>Students, job seekers and founders who need a personal site</td>
+	<td>Free</td>
+	<td><a href="https://cvfy.dev">cvfy.dev</a></td>
+</tr>
+<tr>
+	<td>remove.ac</td>
+	<td>AI / Developer Tools / Image Editing</td>
+	<td>Free browser-local single and 50-image batch background remover plus a drop-in /v1.0/removebg Cloud GPU API with Node, Python, n8n, and MCP support.</td>
+	<td>Developers migrating off remove.bg APIs, e-commerce sellers, and indie makers</td>
+	<td>Freemium</td>
+	<td><a href="https://remove.ac">remove.ac</a></td>
+</tr>
+<tr>
+	<td>MimikFlow</td>
+	<td>SaaS / AI / Sales</td>
+	<td>AI SDR that finds hot leads (buying signals, post engagers, profile visitors), works them across LinkedIn, email and WhatsApp, finds their phone numbers for a call list, and books the meetings.</td>
+	<td>Founders, B2B sales teams and agencies doing outbound</td>
+	<td>Paid (14-day free trial)</td>
+	<td><a href="https://mimikflow.com">mimikflow.com</a></td>
 </tr>
 <tr>
 	<td>Kliv</td>
