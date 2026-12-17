@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>SpokesX</td>
+	<td>SaaS / AI / Video Marketing</td>
+	<td>AI video creation and marketing workspace with isolated brand workspaces, reusable AIGC spokesperson actors, spokesperson and prompt creation modes, upfront credit quotes, and pre-publish human review.</td>
+	<td>Founders, startup operators, and small marketing teams</td>
+	<td>Paid (From $49/mo; free planning tools)</td>
+	<td><a href="https://www.spokesx.com">spokesx.com</a></td>
+</tr>
 </tbody>
 </table>
