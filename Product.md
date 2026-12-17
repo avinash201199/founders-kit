@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>A7s Builder</td>
+	<td>Open Source / AI / Developer Tools</td>
+	<td>MIT open-source, agent-native full-stack AI product starter for Cloudflare Workers, D1, R2, and Containers (via the official cf CLI) with built-in Stripe, Dodo Payments, and Waffo Pancake billing, 8 languages, and optional A7s Analytics integration.</td>
+	<td>Solo founders, indie makers, and small teams building AI SaaS products</td>
+	<td>Free (MIT Open Source)</td>
+	<td><a href="https://builder.a7s.ai">builder.a7s.ai</a></td>
+</tr>
 </tbody>
 </table>
