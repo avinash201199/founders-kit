@@ -608,6 +608,7 @@ This collection includes:
 ### Social Media
 - [Buffer](https://buffer.com/)
 - [BuzzSumo](https://buzzsumo.com/)
+- [igtrackr](https://igtrackr.com/)
 - [Nolyn influencer campaign report template](https://www.nolyn.ai/tools/influencer-campaign-report)
 - [SocialBlade](https://socialblade.com/)
 - [Tubebuddy](https://www.tubebuddy.com/)
