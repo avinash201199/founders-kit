@@ -463,6 +463,7 @@ This collection includes:
 - [Lumen5](https://lumen5.com/)
 - [Captions](https://www.captions.ai/)
 - [Sprites](https://sprites.ai) - AI ads agent for marketers and founders
+- [Magic Hour](https://magichour.ai/) - Browser-based AI video, image, and audio creation platform for creators and teams, with a developer API
 
 ---
 
