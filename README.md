@@ -307,6 +307,7 @@ This collection includes:
 - [Cirrus Insight Deck](https://www.cirrusinsight.com/)
 - [Chagency Deck](https://www.chagency.co.uk/)
 - [30 Legendary Startup Pitch Decks](https://slidebean.com/pitch-deck-examples)
+- [Wall of Decks - Pre-seed and Seed Pitch Decks](https://wallofdecks.com/)
 
 ---
 
