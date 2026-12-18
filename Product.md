@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>Images Upscale</td>
+	<td>SaaS / AI / Image Editing</td>
+	<td>Browser-based 2x/4x AI image upscaler and restoration suite preserving 32-bit PNG transparency, 50-image batch ZIP export, and lossless 300/600 DPI print metadata.</td>
+	<td>Designers, e-commerce sellers, print-on-demand creators, and photographers</td>
+	<td>Freemium</td>
+	<td><a href="https://www.images-upscale.com/en/image-upscaler">www.images-upscale.com</a></td>
+</tr>
 </tbody>
 </table>
