@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>RunMargin</td>
+	<td>AI / Developer Tools</td>
+	<td>Estimates how many free AI requests a subscription can cover at a target margin.</td>
+	<td>AI SaaS founders and developers setting usage limits</td>
+	<td>Free</td>
+	<td><a href="https://runmargin.minihippo9.chatgpt.site/">runmargin.minihippo9.chatgpt.site</a></td>
+</tr>
 </tbody>
 </table>
