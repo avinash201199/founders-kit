@@ -917,6 +917,7 @@ This collection includes:
 - [YouTube](https://www.youtube.com/)
 
 ### Awesome Lists
+- [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups) - Curated list of indie-built AI startups (bootstrapped, pre-seed, and angel-funded)
 - [Awesome Awesomeness](https://github.com/bayandin/awesome-awesomeness)
 - [Awesome CTO](https://github.com/kuchin/awesome-cto)
 - [Awesome TPM](https://github.com/kuchin/awesome-tpm)
