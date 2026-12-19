@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>IndiePerks</td>
+	<td>Developer Tools / Resources</td>
+	<td>Open-source directory of 74 startup credits, long-term free tiers and SaaS deals for indie developers, noting self-apply eligibility, card requirements and overage behavior, checked daily.</td>
+	<td>Indie developers and bootstrapped founders</td>
+	<td>Free</td>
+	<td><a href="https://indieperks.dev">indieperks.dev</a></td>
+</tr>
 </tbody>
 </table>
