@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>Ace Data Cloud Studio</td>
+	<td>AI / Creator Tools</td>
+	<td>Generate a visual draft from a product photo and share the workflow on a branded web workspace.</td>
+	<td>Solo creators, designers, and small studios</td>
+	<td>Paid (usage-based)</td>
+	<td><a href="https://studio.acedata.cloud/">studio.acedata.cloud</a></td>
+</tr>
 </tbody>
 </table>
