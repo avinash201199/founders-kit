@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>PepeHost</td>
+	<td>Gaming / Game Server Hosting</td>
+	<td>Minecraft server hosting in Europe with a Pterodactyl-based panel: Basic plans in Falkenstein (Germany) and Ryzen 9 9950X Premium plans in Warsaw (Poland).</td>
+	<td>Minecraft players, communities and server owners in Europe</td>
+	<td>Paid (from €0.99/week, 7-day free test server)</td>
+	<td><a href="https://pepehost.eu/en/">pepehost.eu</a></td>
+</tr>
 </tbody>
 </table>
