@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>Bitpont</td>
+	<td>Developer Tools / DeFi</td>
+	<td>Explore Earn markets, compare swap routes and look up bridge assets through a public API and hosted MCP server.</td>
+	<td>Wallet developers and AI agent builders</td>
+	<td>Free public reads within limits. Transaction fees may apply.</td>
+	<td><a href="https://www.bitpont.com/developers/">bitpont.com/developers</a></td>
+</tr>
 </tbody>
 </table>
