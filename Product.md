@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>PredictScope</td>
+	<td>AI research</td>
+	<td>Compare event rules and evidence in AI briefs, then check large Polymarket trades and wallet positions.</td>
+	<td>Analysts and researchers following prediction markets</td>
+	<td>Freemium</td>
+	<td><a href="https://predictscope.app/">predictscope.app</a></td>
+</tr>
 </tbody>
 </table>
