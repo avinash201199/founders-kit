@@ -822,6 +822,7 @@ This collection includes:
 - [FeedBear](https://www.feedbear.com/early-stage)
 - [Remote for Startups](https://remote.com/startups)
 - [Pareto Security](https://paretosecurity.com/pricing)
+- [DevDeals](https://devdeals.dev/) - Startup credits, promo codes and student discounts for AI and developer tools, each checked against the official page and dated.
 
 ---
 
