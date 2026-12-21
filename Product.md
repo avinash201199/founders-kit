@@ -355,7 +355,7 @@ Add new products as a new table row at the end of the tbody section, below the p
 <tr>
 	<td>Health Vietnam</td>
 	<td>AI / Healthcare &amp; Developer APIs</td>
-	<td>Free multilingual medical reference (15 languages), 16 browser-private clinical calculators, 5 SKILL.md agent skills, OpenAPI 3.1 REST API, and zero-auth Remote MCP server.</td>
+	<td>Free multilingual medical reference (15 languages), 60 browser-private clinical calculators, 52 health quizzes, 134,700+ Vietnam medical/BHYT facilities, 5 SKILL.md agent skills, OpenAPI 3.1 REST API, and 12-tool zero-auth Remote MCP server.</td>
 	<td>Developers, AI agent builders, clinicians, and health learners</td>
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
