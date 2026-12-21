@@ -243,6 +243,7 @@ This collection includes:
 ### Hiring Resources
 - [Founder Library About Hiring](https://www.founderlibrary.com/hiring)
 - [Job Interviews Don't Work](https://fs.blog/2020/07/job-interviews/)
+- [Employer of record fees for 2027 hiring budgets](https://founden-bot.github.io/besteor-global-employment-data/countries/) - Compare published service fees for one hire or three staggered starts across 30 countries.
 
 ---
 
