@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>B2B Influencers</td>
+	<td>Marketing</td>
+	<td>Find B2B creators, newsletters and podcasts by topic and review past sponsors.</td>
+	<td>Founders and marketers planning sponsorships</td>
+	<td>Free</td>
+	<td><a href="https://b2binfluencer.marketing/">b2binfluencer.marketing</a></td>
+</tr>
 </tbody>
 </table>
