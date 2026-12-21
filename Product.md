@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>Everygen</td>
+	<td>AI / Video &amp; Image Generation</td>
+	<td>AI video and image generator with Seedance, Kling, Wan and Nano Banana models, also usable from Claude and ChatGPT over MCP.</td>
+	<td>Creators and marketers making video ads and social clips</td>
+	<td>Paid</td>
+	<td><a href="https://everygen.ai">everygen.ai</a></td>
+</tr>
 </tbody>
 </table>
