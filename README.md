@@ -846,6 +846,7 @@ This collection includes:
 ### Product Pages
 - [Product Hunt](https://www.producthunt.com/)
 - [SaaSHub](https://www.saashub.com/)
+- [Tool Index](https://toolindex.net/)
 - [AngelList](https://angel.co/)
 - [AlternativeTo](https://alternativeto.net/)
 - [Indie Hackers](https://www.indiehackers.com/)
