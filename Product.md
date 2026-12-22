@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>Pagora</td>
+	<td>AI / Presentations</td>
+	<td>Turns PDFs, Word docs, rough PowerPoint decks, notes, and numbers into polished slide decks—present online on pagora.page or export editable .pptx.</td>
+	<td>Founders, consultants, product teams, and professionals</td>
+	<td>Freemium</td>
+	<td><a href="https://trypagora.com">trypagora.com</a></td>
+</tr>
 </tbody>
 </table>
