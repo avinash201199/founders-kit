@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>Seonix</td>
+	<td>SaaS / AI / SEO</td>
+	<td>Audits a site, finds keywords, writes SEO articles in 50+ languages, publishes them to WordPress, Shopify, Webflow, Ghost or Wix, and checks if ChatGPT and Gemini name the brand.</td>
+	<td>Business owners without an SEO team</td>
+	<td>Freemium</td>
+	<td><a href="https://seonix.ai">seonix.ai</a></td>
+</tr>
 </tbody>
 </table>
