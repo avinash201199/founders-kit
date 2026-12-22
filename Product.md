@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>XXF Tools</td>
+	<td>Developer Tools</td>
+	<td>Compare JSON responses, generate TypeScript interfaces and test HLS video playback in the browser.</td>
+	<td>Frontend developers, API testers and video engineers</td>
+	<td>Free</td>
+	<td><a href="https://xxf.app/">xxf.app</a></td>
+</tr>
 </tbody>
 </table>
