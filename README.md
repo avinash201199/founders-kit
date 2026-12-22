@@ -451,6 +451,7 @@ This collection includes:
 - [Blush](https://blush.design/)
 - [Lottie](https://lottiefiles.com/)
 - [Rive](https://rive.app/)
+- [WebGPU Storm Clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/) - Animated background with lightning flashes for browsers that support WebGPU.
 
 ---
 
