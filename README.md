@@ -716,6 +716,7 @@ This collection includes:
 - [Datadog](https://www.datadoghq.com/)
 - [SolidPing](https://www.solidping.io/)
 - [Fivenines](https://fivenines.io/)
+- [exit1.dev](https://exit1.dev/) - Uptime and SSL monitoring with status pages; free plan with 50 monitors
 
 ---
 
