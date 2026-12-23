@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>Shadcnblocks</td>
+	<td>Developer Tools / UI Library</td>
+	<td>Blocks, components, and templates for shadcn/ui, React, and Tailwind CSS, installable with the shadcn CLI.</td>
+	<td>Developers and founders building websites and web apps with React</td>
+	<td>Free blocks, one-time payment for the rest</td>
+	<td><a href="https://www.shadcnblocks.com">shadcnblocks.com</a></td>
+</tr>
 </tbody>
 </table>
