@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>Free Custom Domain Email</td>
+	<td>SaaS / Email Hosting</td>
+	<td>Hosted email for one domain you own, with up to 10 private mailboxes, 500 MB shared storage, webmail, IMAP, and SMTP.</td>
+	<td>Freelancers and small teams with their own domain</td>
+	<td>Free (public beta, limited availability)</td>
+	<td><a href="https://freecustomdomain.email/">freecustomdomain.email</a></td>
+</tr>
 </tbody>
 </table>
