@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>InstantSite</td>
+	<td>SaaS / AI / Website Builder</td>
+	<td>AI-assisted website builder for US small businesses. Publishing costs $19 a month or $97 a year.</td>
+	<td>Small business owners in the United States</td>
+	<td>Free preview, paid to publish</td>
+	<td><a href="https://tryinstantsite.com/">tryinstantsite.com</a></td>
+</tr>
 </tbody>
 </table>
