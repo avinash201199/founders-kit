@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>pi-n</td>
+	<td>AI / Developer Tools</td>
+	<td>Local coding workbench powered by Pi. It trims duplicate tool descriptions to keep harness tax low and uses Rust to schedule parallel agents that hand off code through Git workspaces.</td>
+	<td>Developers and small teams working with coding agents</td>
+	<td>Free and open source (MIT). Bring your own model provider.</td>
+	<td><a href="https://github.com/zhexusun10/pi-n">github.com/zhexusun10/pi-n</a></td>
+</tr>
 </tbody>
 </table>
