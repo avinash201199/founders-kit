@@ -948,6 +948,7 @@ This collection includes:
 - [AwesomeIndie](https://awesomeindie.com/)
 - [StarTap](https://startap.cc/) — Free directory where makers list websites and visitors support projects through a star-clicking game.
 - [SaaSCity](https://saascity.io/) — Interactive 3D SaaS and startup launch directory with a curated [free dofollow directories list](https://saascity.io/free-dofollow-directories).
+- [FinderLaunch](https://finderlaunch.com/) — Free community launch platform with upvotes and comments, plus a [list of 900+ launch directories](https://finderlaunch.com/directories).
 
 ### Relevant Subreddits
 - [r/coding](https://www.reddit.com/r/coding/)
