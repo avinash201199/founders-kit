@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>Stepthrough</td>
+	<td>AI / Directory &amp; Launch</td>
+	<td>Free AI tools directory with hand-reviewed dofollow listings, no account needed, and a submit API for AI agents.</td>
+	<td>Founders and makers launching AI tools</td>
+	<td>Free</td>
+	<td><a href="https://ynteractive.com/content/ai-tools/submit">ynteractive.com/content/ai-tools/submit</a></td>
+</tr>
 </tbody>
 </table>
