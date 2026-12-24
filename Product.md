@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>BulkPublish</td>
+	<td>SaaS / Marketing</td>
+	<td>Social media scheduler for 15 networks with one calendar, bulk scheduling, approvals, analytics, an API and an MCP server.</td>
+	<td>Founders, creators, small teams and agencies</td>
+	<td>Freemium</td>
+	<td><a href="https://www.bulkpublish.com">bulkpublish.com</a></td>
+</tr>
 </tbody>
 </table>
