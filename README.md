@@ -660,6 +660,7 @@ This collection includes:
 
 ## Media & Video
 
+- [Marly Studio](https://marly.studio/?utm_source=github&utm_medium=referral)
 - [Talevideo](https://www.talevideo.com/)
 - [Uppbeat](https://uppbeat.io/)
 
