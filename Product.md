@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>LabelTrim Pro</td>
+	<td>E-commerce / Fulfillment</td>
+	<td>Browser-local 4x6 thermal shipping label cropper with SKU packing notes, pick lists, and zero file uploads.</td>
+	<td>E-commerce sellers on Shopify, eBay, Etsy, Poshmark, and Depop printing 4x6 thermal labels</td>
+	<td>Freemium</td>
+	<td><a href="https://labeltrim.deepfundai.com/">labeltrim.deepfundai.com</a></td>
+</tr>
 </tbody>
 </table>
