@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>BizGoat Changelog Entry Writer</td>
+	<td>SaaS / Product</td>
+	<td>Turns a few lines about a release into a Markdown changelog entry, a short post and a thank-you note for the users who asked. No signup.</td>
+	<td>Founders and small SaaS teams who ship updates and want to tell users about them</td>
+	<td>Free</td>
+	<td><a href="https://bizgoat.io/tools/changelog-writer">bizgoat.io/tools/changelog-writer</a></td>
+</tr>
 </tbody>
 </table>
