@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>BrewPage</td>
+	<td>Web Hosting / Developer Tools</td>
+	<td>Puts an HTML or Markdown page or a small static site online at an HTTPS link, with no signup. You set how long it stays, then it expires. An HTML page can also save what visitors enter, such as feedback or sign-up form answers.</td>
+	<td>Founders who need a test page or a feedback form online without running a backend</td>
+	<td>Free</td>
+	<td><a href="https://brewpage.app">brewpage.app</a></td>
+</tr>
 </tbody>
 </table>
