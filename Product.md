@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>ZoneIA</td>
+	<td>AI</td>
+	<td>French-language directory of 480+ AI tools, with dated prices and their sources.</td>
+	<td>French speakers choosing an AI tool, and makers who want to list one</td>
+	<td>Free</td>
+	<td><a href="https://zoneia.fr/">zoneia.fr</a></td>
+</tr>
 </tbody>
 </table>
