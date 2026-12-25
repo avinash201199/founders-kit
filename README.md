@@ -716,6 +716,7 @@ This collection includes:
 - [Datadog](https://www.datadoghq.com/)
 - [SolidPing](https://www.solidping.io/)
 - [Fivenines](https://fivenines.io/)
+- [12happy](https://www.12hpy.com/) - Uptime monitoring and status pages, with a free plan of 50 monitors checked every 5 minutes.
 
 ---
 
