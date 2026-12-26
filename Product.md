@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>Trusty Calculator</td>
+	<td>Business / Finance</td>
+	<td>Calculates card processing fees, break-even sales and subscription prices from your costs.</td>
+	<td>Founders and small teams setting prices</td>
+	<td>Free</td>
+	<td><a href="https://trustycalculator.com/business">trustycalculator.com/business</a></td>
+</tr>
 </tbody>
 </table>
