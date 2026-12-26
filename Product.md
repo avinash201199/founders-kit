@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>SuperMacaw</td>
+	<td>SaaS / Marketing</td>
+	<td>Tracks partner referrals, calculates commissions on sales and renewals, and records external payouts.</td>
+	<td>SaaS founders and mobile app teams</td>
+	<td>Paid</td>
+	<td><a href="https://supermacaw.com">supermacaw.com</a></td>
+</tr>
 </tbody>
 </table>
