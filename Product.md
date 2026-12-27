@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>TranscriptFeed</td>
+	<td>Developer Tools / Data API / AI</td>
+	<td>YouTube transcript, metadata, discovery, and channel RSS API returning JSON, Markdown, SRT, text, or chapter-aware RAG chunks via REST and a 9-tool read-only MCP server.</td>
+	<td>Developers building RAG pipelines, video research tools, and AI agents</td>
+	<td>Freemium (100 free trial credits for 90 days, no card; PAYG from $0.90/1K)</td>
+	<td><a href="https://transcriptfeed.com">transcriptfeed.com</a></td>
+</tr>
 </tbody>
 </table>
