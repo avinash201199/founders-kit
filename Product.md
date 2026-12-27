@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>AgencyX</td>
+	<td>Website Builder / AI</td>
+	<td>Website builder with hosting, blog and forms: edit by clicking, with a built-in AI assistant, or from an AI agent over MCP.</td>
+	<td>Small businesses, charities and founders who need a website without a developer</td>
+	<td>Freemium</td>
+	<td><a href="https://agencyx.dev">agencyx.dev</a></td>
+</tr>
 </tbody>
 </table>
