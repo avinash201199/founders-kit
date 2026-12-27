@@ -607,6 +607,7 @@ This collection includes:
 
 ### Social Media
 - [Buffer](https://buffer.com/)
+- [Sofia](https://www.sofia-post.com/en) - Draft social posts from photos and schedule them in WhatsApp.
 - [BuzzSumo](https://buzzsumo.com/)
 - [Nolyn influencer campaign report template](https://www.nolyn.ai/tools/influencer-campaign-report)
 - [SocialBlade](https://socialblade.com/)
