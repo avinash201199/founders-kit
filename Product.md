@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>Cambler</td>
+	<td>Photography / Mobile Apps / Creator Tools</td>
+	<td>On-device camera app for iPhone and Android combining 39 classic CCD digicam, 35mm film, instant, and MiniDV bodies with 5 prime lenses (21–90mm), 76-point portrait contour, and manual PRO Fn cinema scopes.</td>
+	<td>Photographers, creators, and iOS/Android users who want classic camera optics and manual controls in one local app</td>
+	<td>Paid (Free trial)</td>
+	<td><a href="https://cambler.app">cambler.app</a></td>
+</tr>
 </tbody>
 </table>
