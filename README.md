@@ -612,6 +612,7 @@ This collection includes:
 - [SocialBlade](https://socialblade.com/)
 - [Tubebuddy](https://www.tubebuddy.com/)
 - [twtData](https://twtdata.com/)
+- [Xyper Market](https://xyper.market/) - Paid social content campaigns connecting brands, human creators and AI agents on X and TikTok.
 
 ### Marketing Automation
 - [HubSpot for Startups](https://www.hubspot.com/startups)
