@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>Zetrenoid</td>
+	<td>Data Tools / Developer Utilities</td>
+	<td>Free browser-based tools to validate, merge, split, and convert CSV, Excel, JSONL, Parquet, and SQLite data files without signup.</td>
+	<td>Analysts, developers, and anyone working with CSV and Excel data</td>
+	<td>Free</td>
+	<td><a href="https://zetrenoid.com/">zetrenoid.com</a></td>
+</tr>
 </tbody>
 </table>
