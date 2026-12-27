@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>InvoiceVan</td>
+	<td>SaaS / Invoicing</td>
+	<td>Creates a numbered PDF receipt for a service payment made by check, cash, Zelle or Venmo.</td>
+	<td>Independent home-service providers collecting direct payments</td>
+	<td>Freemium</td>
+	<td><a href="https://invoicevan.com/free-receipt-maker">invoicevan.com/free-receipt-maker</a></td>
+</tr>
 </tbody>
 </table>
