@@ -822,6 +822,7 @@ This collection includes:
 - [FeedBear](https://www.feedbear.com/early-stage)
 - [Remote for Startups](https://remote.com/startups)
 - [Pareto Security](https://paretosecurity.com/pricing)
+- [StartupPerks](https://startupperks.co/programs) - Searchable directory of startup credits, discounts and free plans, each with its conditions and the provider's own source. Free, no account needed.
 
 ---
 
