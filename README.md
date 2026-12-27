@@ -846,6 +846,7 @@ This collection includes:
 ### Product Pages
 - [Product Hunt](https://www.producthunt.com/)
 - [SaaSHub](https://www.saashub.com/)
+- [RankInPublic](https://rankinpublic.xyz/) - Free startup & SaaS launch directory (DR 55) with keyless Agent API (`POST /api/agent/submit`, `/llms.txt`) and free dofollow backlink verification
 - [AngelList](https://angel.co/)
 - [AlternativeTo](https://alternativeto.net/)
 - [Indie Hackers](https://www.indiehackers.com/)
