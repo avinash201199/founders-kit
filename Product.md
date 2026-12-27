@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>ExportFerry Vendor</td>
+	<td>Finance &amp; Accounting</td>
+	<td>Matches bills to original PDFs locally from a CSV and folders or a supported ERPNext 15 or 16 backup.</td>
+	<td>Small teams handing purchase invoices to a bookkeeper</td>
+	<td>One-time (US$29, free preview)</td>
+	<td><a href="https://exportferry.com/vendor-bill-file-matching/">exportferry.com/vendor-bill-file-matching/</a></td>
+</tr>
 </tbody>
 </table>
