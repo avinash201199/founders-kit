@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>LLM Cost</td>
+	<td>Developer Tools</td>
+	<td>Compare LLM API token prices and estimate costs for 115 models from 12 providers, with source links.</td>
+	<td>Developers estimating LLM API costs</td>
+	<td>Free</td>
+	<td><a href="https://llmcost.tech">llmcost.tech</a></td>
+</tr>
 </tbody>
 </table>
