@@ -232,6 +232,7 @@ This collection includes:
 - [Namechk](https://namechk.com/)
 - [BrandBucket](https://www.brandbucket.com/)
 - [Squadhelp](https://www.squadhelp.com/)
+- [Namient](https://namient.com)
 
 ### Co-founders
 - [Toskie](https://toskie.com/) - Verified work-life platform to find collaborators nearby with TeamUp, plus verified businesses, jobs and upskilling.
