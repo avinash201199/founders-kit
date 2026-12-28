@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>Zipline</td>
+	<td>Developer Tools / CI</td>
+	<td>Runs GitHub Actions jobs on hosted Linux machines with 2 to 64 vCPU, billed by the millisecond.</td>
+	<td>Startups and engineering teams that build and test on GitHub Actions</td>
+	<td>Freemium</td>
+	<td><a href="https://zipline.fast">zipline.fast</a></td>
+</tr>
 </tbody>
 </table>
