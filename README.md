@@ -393,6 +393,7 @@ This collection includes:
 - [Screely](https://screely.com/)
 - [BudgetPixel Design Templates](https://budgetpixel.com/design/templates)
 - [QR Code Shed](https://qrcodeshed.com/bulk-qr-code-generator/)
+- [TinyGIF](https://tinygif.app/)
 
 ### UI Libraries
 - [Ant.design](https://ant.design/)
