@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>PageFacet</td>
+	<td>SaaS / AI / Developer Tools</td>
+	<td>Website screenshot, clean Markdown extraction, ComputedDesign tokens, DNS/TLS site checks, and Hosted MCP API on non-expiring PAYG credits ($0.30 cardless trial; $0 on business failures and 24h cache hits).</td>
+	<td>Developers, AI agent builders, and product teams capturing or auditing public web pages</td>
+	<td>Freemium</td>
+	<td><a href="https://pagefacet.dev">pagefacet.dev</a></td>
+</tr>
 </tbody>
 </table>
