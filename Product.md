@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>Frank AI Researcher</td>
+	<td>SaaS / AI / User Research</td>
+	<td>Frank AI Researcher runs voice interviews, with optional participant video, in 50+ interview languages.</td>
+	<td>Founders, product managers, and user researchers</td>
+	<td>Freemium</td>
+	<td><a href="https://www.hifrank.ai/">www.hifrank.ai</a></td>
+</tr>
 </tbody>
 </table>
