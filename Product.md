@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>Altworthy</td>
+	<td>Software directory</td>
+	<td>Find alternatives to Big Tech apps and compare their owners, prices and licenses.</td>
+	<td>People and teams switching away from Gmail, WhatsApp or other Big Tech apps</td>
+	<td>Free</td>
+	<td><a href="https://altworthy.com/">altworthy.com</a></td>
+</tr>
 </tbody>
 </table>
