@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>Airscale</td>
+	<td>SaaS / AI / Marketing</td>
+	<td>Builds prospect lists, finds professional email addresses and phone numbers, and enriches lead data.</td>
+	<td>Founders, sales teams, and marketers</td>
+	<td>Paid</td>
+	<td><a href="https://airscale.io">airscale.io</a></td>
+</tr>
 </tbody>
 </table>
