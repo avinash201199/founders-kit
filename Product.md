@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>QuickSummit Shopify Redirect Map Builder</td>
+	<td>Ecommerce / SEO</td>
+	<td>Matches old product paths to Shopify handles by SKU and exports a draft redirect CSV and a separate review list.</td>
+	<td>Store owners moving a product catalog to Shopify</td>
+	<td>Free</td>
+	<td><a href="https://quicksummit.net/shopify-redirect-map-builder/">quicksummit.net/shopify-redirect-map-builder/</a></td>
+</tr>
 </tbody>
 </table>
