@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>UpvotePulse</td>
+	<td>Developer Tools / Data API &amp; MCP</td>
+	<td>Read-only public Reddit data API with private Atom 1.0 feeds, HMAC-SHA256 webhooks, and a 7-tool hosted MCP server. Unaffiliated with Reddit, Inc.</td>
+	<td>Developers, researchers, and AI agent builders monitoring public Reddit threads</td>
+	<td>Freemium</td>
+	<td><a href="https://upvotepulse.com/">upvotepulse.com</a></td>
+</tr>
 </tbody>
 </table>
