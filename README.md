@@ -393,6 +393,7 @@ This collection includes:
 - [Screely](https://screely.com/)
 - [BudgetPixel Design Templates](https://budgetpixel.com/design/templates)
 - [QR Code Shed](https://qrcodeshed.com/bulk-qr-code-generator/)
+- [LobbyClip Photo Layout](https://www.lobbyclip.com/) — Combine two photos into a free PNG layout without an account; separate AI video generation is paid.
 
 ### UI Libraries
 - [Ant.design](https://ant.design/)
