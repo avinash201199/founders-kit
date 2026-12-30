@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>Rizamo</td>
+	<td>Social Media Management &amp; API</td>
+	<td>Publish and schedule posts, read results and answer comments and messages, from a dashboard, REST API or MCP server</td>
+	<td>Founders, small teams, agencies and developers</td>
+	<td>Freemium</td>
+	<td><a href="https://rizamo.com">rizamo.com</a></td>
+</tr>
 </tbody>
 </table>
