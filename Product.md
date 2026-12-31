@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>NFX Signal Investor Scraper (Apify)</td>
+	<td>Fundraising / Data API</td>
+	<td>Unofficial scraper that exports VC investors and firms from Signal by NFX as JSON, with check size, stage, sector and location.</td>
+	<td>Founders building an investor list for a fundraise</td>
+	<td>Freemium ($5 of free monthly credit, about 3,300 investors)</td>
+	<td><a href="https://apify.com/johnvc/nfx-signal-investor-api">apify.com/johnvc/nfx-signal-investor-api</a></td>
+</tr>
 </tbody>
 </table>
