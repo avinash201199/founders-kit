@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>Open Business School</td>
+	<td>Education / Business</td>
+	<td>Free bilingual business cases and editable spreadsheets for practising pricing, cash flow, and hiring decisions.</td>
+	<td>Founders and managers</td>
+	<td>Free</td>
+	<td><a href="https://github.com/AdamAIliu/ai-business-decisions">github.com/AdamAIliu/ai-business-decisions</a></td>
+</tr>
 </tbody>
 </table>
