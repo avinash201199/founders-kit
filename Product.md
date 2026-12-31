@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+<td>Skip The Rest</td>
+<td>Software Directory</td>
+<td>Helps small teams choose online software: one clear pick for the work, what it costs that team, and where the price was seen.</td>
+<td>Small teams and founders choosing software</td>
+<td>Free</td>
+<td><a href="https://skiptherest.com/">skiptherest.com</a></td>
+</tr>
 </tbody>
 </table>
