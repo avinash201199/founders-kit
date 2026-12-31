@@ -282,6 +282,7 @@ This collection includes:
 - [Product Hunt](https://www.producthunt.com/)
 - [Betalist](https://betalist.com/)
 - [MEDIAPRONET](https://mediapronet.com/)
+- [LaunchYay](https://launchyay.com/) - founders launch together every Tuesday
 
 ---
 
