@@ -243,6 +243,7 @@ This collection includes:
 ### Hiring Resources
 - [Founder Library About Hiring](https://www.founderlibrary.com/hiring)
 - [Job Interviews Don't Work](https://fs.blog/2020/07/job-interviews/)
+- [Where can you afford to hire?](https://besteor.co/where-can-you-afford-to-hire?utm_source=founders-kit) - Enter a one-year budget and a role to see the countries where it covers pay, employer taxes, provider fee and deposit, and the earliest start date. Free, no account.
 
 ---
 
