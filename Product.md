@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>LightCanvas AI</td>
+	<td>AI / Design</td>
+	<td>Generate AI images for free and download watermark-free PNGs without signing up.</td>
+	<td>Founders and designers making landing page illustrations and product mockups</td>
+	<td>Freemium</td>
+	<td><a href="https://lightcanvasai.com/">lightcanvasai.com</a></td>
+</tr>
 </tbody>
 </table>
