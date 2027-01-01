@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>DSH Explore</td>
+	<td>AI / Developer Tools</td>
+	<td>Try interactive AI projects and use prompt templates with tests to prototype similar interactions.</td>
+	<td>Founders, designers and developers prototyping web apps</td>
+	<td>Free gallery and templates</td>
+	<td><a href="https://dshapp.ai/">dshapp.ai</a></td>
+</tr>
 </tbody>
 </table>
