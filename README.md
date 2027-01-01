@@ -846,6 +846,7 @@ This collection includes:
 ### Product Pages
 - [Product Hunt](https://www.producthunt.com/)
 - [SaaSHub](https://www.saashub.com/)
+- [AffiliList](https://www.affililist.com/submit) - Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs.
 - [AngelList](https://angel.co/)
 - [AlternativeTo](https://alternativeto.net/)
 - [Indie Hackers](https://www.indiehackers.com/)
