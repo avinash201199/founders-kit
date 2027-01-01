@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>ExactGIF</td>
+	<td>Video / Image Tools</td>
+	<td>Convert video clips to GIFs under a selected file size limit in the browser.</td>
+	<td>Founders preparing product demos, technical writers and creators</td>
+	<td>Free</td>
+	<td><a href="https://exactgif.com/">exactgif.com</a></td>
+</tr>
 </tbody>
 </table>
