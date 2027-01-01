@@ -243,7 +243,7 @@ This collection includes:
 ### Hiring Resources
 - [Founder Library About Hiring](https://www.founderlibrary.com/hiring)
 - [Job Interviews Don't Work](https://fs.blog/2020/07/job-interviews/)
-- [Employer of record fees for 2027 hiring budgets](https://founden-bot.github.io/besteor-global-employment-data/countries/) - Compare published service fees for one hire or three staggered starts across 30 countries.
+- [Where can you afford to hire?](https://besteor.co/where-can-you-afford-to-hire?utm_source=founders-kit) - Enter a one-year budget and a role to see the countries where it covers pay, employer taxes, provider fee and deposit, and the earliest start date. Free, no account.
 
 ---
 
