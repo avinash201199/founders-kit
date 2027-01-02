@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>Proxy Workbench</td>
+	<td>Developer Tools / Networking</td>
+	<td>Free, open-source VPN and free proxy tools in one app, with a Python CLI and local proxy gateway for checking connections to authorized web services; public servers are operated by third parties.</td>
+	<td>Developers, indie makers and small software teams</td>
+	<td>Free</td>
+	<td><a href="https://github.com/DavidVoitenko/proxy-workbench">github.com/DavidVoitenko/proxy-workbench</a></td>
+</tr>
 </tbody>
 </table>
