@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>FineDot</td>
+	<td>Developer Tools / Remote Desktop</td>
+	<td>Native Apple Silicon Mac-to-Mac remote desktop with 4:2:2 10-bit text clarity, up to 120 Hz scrolling, native IME, and direct E2E LAN/Tailscale connections without cloud relays or accounts.</td>
+	<td>macOS developers and indie teams working across multiple Macs</td>
+	<td>One-time (14 active-day trial; unlimited free hosts)</td>
+	<td><a href="https://finedot.app/">finedot.app</a></td>
+</tr>
 </tbody>
 </table>
