@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>Clinko</td>
+	<td>Professional networking</td>
+	<td>Ask your AI assistant to suggest potential co-founders, see why they might be a fit, and review an invitation before sending it.</td>
+	<td>Founders looking for a co-founder</td>
+	<td>Free (daily limits)</td>
+	<td><a href="https://clinko.ai/en/">clinko.ai/en/</a></td>
+</tr>
 </tbody>
 </table>
