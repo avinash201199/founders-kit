@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>CodeNomad</td>
+	<td>AI / Developer Tools</td>
+	<td>Open-source native Rust workspace for running OpenCode AI coding agents across projects, parallel git worktrees, and scheduled Missions on Windows, macOS, Linux, Android, iOS, and Web, with encrypted HTTPS remote pairing (MIT).</td>
+	<td>Developers, solo builders, and engineering teams</td>
+	<td>Free</td>
+	<td><a href="https://github.com/NeuralNomadsAI/CodeNomad">GitHub</a></td>
+</tr>
 </tbody>
 </table>
