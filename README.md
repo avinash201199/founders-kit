@@ -513,6 +513,7 @@ This collection includes:
 - [Bolt](https://www.bolt.com/)
 - [Paymob](https://www.paymob.com/)
 - [Paytabs](https://www.paytabs.com/)
+- [SaraCloud country table](https://tools.saracloud.app/countries) - Free table showing which payment platforms accept businesses in 185 countries and regions, including Stripe, Paddle, Polar, Creem and Dodo.
 
 ---
 
