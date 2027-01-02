@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>obop</td>
+	<td>CRM / ERP</td>
+	<td>Self-hosted CRM for tracking leads, preparing quotes and turning confirmed orders into draft invoices.</td>
+	<td>Founders and small sales teams</td>
+	<td>Free</td>
+	<td><a href="https://obop.dev/">obop.dev</a></td>
+</tr>
 </tbody>
 </table>
