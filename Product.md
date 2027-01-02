@@ -360,5 +360,13 @@ Add new products as a new table row at the end of the tbody section, below the p
 	<td>Free</td>
 	<td><a href="https://healthvietnam.com/en/tools">healthvietnam.com/en/tools</a></td>
 </tr>
+<tr>
+	<td>GenPlenty</td>
+	<td>AI / Video</td>
+	<td>Turns a product photo into a short video using a motion prompt and shows the estimated credits before rendering.</td>
+	<td>Founders and marketers preparing product demos and landing page clips</td>
+	<td>Paid</td>
+	<td><a href="https://genplenty.com/">genplenty.com</a></td>
+</tr>
 </tbody>
 </table>
